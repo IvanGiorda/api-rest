@@ -1,0 +1,150 @@
+{
+  "toyota": {
+    "modelos": ["Corolla", "Camry", "RAV4", "Hilux"],
+    "especificaciones": {
+      "Corolla": {
+        "combustible": "Nafta",
+        "hp": 169,
+        "traccion": "Delantera",
+        "transmision": "CVT",
+        "cilindrada": "2.0L",
+        "torque": "210 Nm"
+      },
+      "Camry": {
+        "combustible": "Híbrido",
+        "hp": 218,
+        "traccion": "Delantera",
+        "transmision": "CVT",
+        "cilindrada": "2.5L",
+        "torque": "221 Nm"
+      },
+      "RAV4": {
+        "combustible": "Híbrido",
+        "hp": 219,
+        "traccion": "4x4",
+        "transmision": "CVT",
+        "cilindrada": "2.5L",
+        "torque": "221 Nm"
+      },
+      "Hilux": {
+        "combustible": "Diesel",
+        "hp": 204,
+        "traccion": "4x4",
+        "transmision": "Automática 6 vel",
+        "cilindrada": "2.8L",
+        "torque": "500 Nm"
+      }
+    }
+  },
+  "ford": {
+    "modelos": ["Mustang", "F-150", "Ranger", "Explorer"],
+    "especificaciones": {
+      "Mustang": {
+        "combustible": "Nafta",
+        "hp": 450,
+        "traccion": "Trasera",
+        "transmision": "Automática 10 vel",
+        "cilindrada": "5.0L V8",
+        "torque": "529 Nm"
+      },
+      "F-150": {
+        "combustible": "Nafta",
+        "hp": 400,
+        "traccion": "4x4",
+        "transmision": "Automática 10 vel",
+        "cilindrada": "3.5L V6 Turbo",
+        "torque": "678 Nm"
+      },
+      "Ranger": {
+        "combustible": "Diesel",
+        "hp": 170,
+        "traccion": "4x4",
+        "transmision": "Automática 10 vel",
+        "cilindrada": "2.0L Turbo",
+        "torque": "405 Nm"
+      },
+      "Explorer": {
+        "combustible": "Nafta",
+        "hp": 300,
+        "traccion": "4x4",
+        "transmision": "Automática 10 vel",
+        "cilindrada": "2.3L Turbo",
+        "torque": "420 Nm"
+      }
+    }
+  },
+  "peugeot": {
+    "modelos": ["405", "206", "208", "308"],
+    "especificaciones": {
+      "405": {
+        "combustible": "Nafta",
+        "hp": 110,
+        "traccion": "Delantera",
+        "transmision": "Manual 5 vel",
+        "cilindrada": "1.9L",
+        "torque": "160 Nm"
+      },
+      "206": {
+        "combustible": "Nafta",
+        "hp": 110,
+        "traccion": "Delantera",
+        "transmision": "Manual 5 vel",
+        "cilindrada": "1.6L",
+        "torque": "147 Nm"
+      },
+      "208": {
+        "combustible": "Nafta",
+        "hp": 130,
+        "traccion": "Delantera",
+        "transmision": "Automática 6 vel",
+        "cilindrada": "1.6L Turbo",
+        "torque": "230 Nm"
+      },
+      "308": {
+        "combustible": "Nafta",
+        "hp": 165,
+        "traccion": "Delantera",
+        "transmision": "Automática 8 vel",
+        "cilindrada": "1.6L Turbo",
+        "torque": "240 Nm"
+      }
+    }
+  },
+  "volkswagen": {
+    "modelos": ["Polo", "Virtus", "T-Cross", "Amarok"],
+    "especificaciones": {
+      "Polo": {
+        "combustible": "Nafta",
+        "hp": 128,
+        "traccion": "Delantera",
+        "transmision": "Automática 6 vel",
+        "cilindrada": "1.0L TSI",
+        "torque": "200 Nm"
+      },
+      "Virtus": {
+        "combustible": "Nafta",
+        "hp": 128,
+        "traccion": "Delantera",
+        "transmision": "Automática 6 vel",
+        "cilindrada": "1.0L TSI",
+        "torque": "200 Nm"
+      },
+      "T-Cross": {
+        "combustible": "Nafta",
+        "hp": 128,
+        "traccion": "Delantera",
+        "transmision": "Automática 6 vel",
+        "cilindrada": "1.0L TSI",
+        "torque": "200 Nm"
+      },
+      "Amarok": {
+        "combustible": "Diesel",
+        "hp": 258,
+        "traccion": "4x4",
+        "transmision": "Automática 10 vel",
+        "cilindrada": "3.0L V6 TDI",
+        "torque": "580 Nm"
+      }
+    }
+  }
+}
